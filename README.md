@@ -1,0 +1,1 @@
+# Chiman-stock-manager
